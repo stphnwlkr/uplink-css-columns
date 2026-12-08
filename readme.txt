@@ -2,9 +2,9 @@
 Contributors: stphnwlkr
 Tags: blocks, columns, gutenberg, layout, typography
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Add CSS Multi-column layout, rules, spanning, and fragmentation controls to core
 
 Uplink CSS Columns adds an accessible inspector panel, an editor preview, and
 server-rendered front-end styles for CSS Multi-column layouts. It has been tested
-with WordPress 7.1.1 RC1.
+with WordPress 7.2.
 
 Group, Paragraph, and List blocks receive the complete set of controls. Any
 other registered block nested inside a Group receives the Span parent columns
@@ -80,6 +80,9 @@ support before using them in production.
 3. The CSS Columns inspector controls for layout, fragmentation, column rules, experimental properties, and parent-column spanning.
 
 == Changelog ==
+
+= 1.1.4 =
+* Confirmed compatibility with WordPress 7.2. No functional changes.
 
 = 1.1.3 =
 * Refreshed the WordPress.org icon and added matching Uplink directory banners.
